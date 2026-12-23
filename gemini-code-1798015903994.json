@@ -1,0 +1,18 @@
+{
+  "name": "PulseStream Music PWA",
+  "short_name": "PulseStream",
+  "description": "Aplikasi pemain muzik PWA bergaya Spotify",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#1db954",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2111/2111624.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
